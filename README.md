@@ -1,8 +1,9 @@
 <div align="center">
 
-![GitSkins wordmark for Marupaka Karthikesh](https://www.gitskins.com/api/section/wordmark?username=Techtitan-techy&theme=github-dark&label=Marupaka%20Karthikesh)
-
-![GitSkins profile hero for Techtitan-techy](https://www.gitskins.com/api/section/hero?username=Techtitan-techy&theme=github-dark&mode=dark)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=12&text=Marupaka%20Karthikesh&fontSize=42&fontColor=FFFFFF&animation=twinkling&desc=Software%20Engineer%20%E2%80%A2%20AI%2FML%20Developer&descAlignY=72&descSize=18">
+  <img alt="Marupaka Karthikesh - Software Engineer and AI/ML Developer" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:111827,100:2563EB&text=Marupaka%20Karthikesh&fontSize=42&fontColor=FFFFFF&animation=twinkling&desc=Software%20Engineer%20%E2%80%A2%20AI%2FML%20Developer&descAlignY=72&descSize=18">
+</picture>
 
 **Software Engineer • AI/ML Developer • Backend-Oriented Problem Solver**  
 Building practical products with clear business value  
@@ -20,8 +21,6 @@ Hyderabad, India • Open to internships and entry-level software roles
 
 </div>
 
-> If GitSkins visuals do not load, the profile details, projects, and links below still include all key information.
-
 ## Recruiter Snapshot
 
 - 🎯 **Target Roles:** Software Engineer Intern, Backend/Full-Stack Intern
@@ -29,13 +28,9 @@ Hyderabad, India • Open to internships and entry-level software roles
 - 🛠️ **Primary Stack:** Python, Java, JavaScript, React, Git/GitHub
 - 🤝 **Working Style:** Fast learner, ownership mindset, focus on practical outcomes
 
-![GitSkins highlights for profile focus areas](https://www.gitskins.com/api/section/highlights?username=Techtitan-techy&theme=github-dark&items=Software%20Engineering::Backend%20logic%20and%20problem%20solving|AI%2FML::Data-driven%20project%20development|Hyderabad%2C%20India::Open%20to%20internship%20opportunities)
-
 ## About Me
 
 I’m a Computer Science Engineering (AI/ML) student focused on translating ideas into working software. I enjoy building systems that are useful in real scenarios—especially where backend engineering, data, and user experience intersect.
-
-![GitSkins language stack for Techtitan-techy](https://www.gitskins.com/api/section/stack?username=Techtitan-techy&theme=github-dark)
 
 ## Technical Toolkit
 
@@ -69,7 +64,10 @@ Responsive personal portfolio presenting projects and technical profile in a rec
 
 ## GitHub Snapshot
 
-![GitSkins GitHub stats for Techtitan-techy](https://www.gitskins.com/api/section/stats?username=Techtitan-techy&theme=github-dark)
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Techtitan-techy&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics for Techtitan-techy" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Techtitan-techy&layout=compact&theme=github_dark&hide_border=true" alt="Most-used programming languages" />
+</p>
 
 ## Contact
 
