@@ -64,10 +64,7 @@ Responsive personal portfolio presenting projects and technical profile in a rec
 
 ## GitHub Snapshot
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Techtitan-techy&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics for Techtitan-techy" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Techtitan-techy&layout=compact&theme=github_dark&hide_border=true" alt="Most-used programming languages" />
-</p>
+![GitHub activity, community, repository, and language metrics](./metrics.svg)
 
 ## Contact
 
