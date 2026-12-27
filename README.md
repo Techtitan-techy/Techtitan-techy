@@ -2,6 +2,12 @@
 
 **Software Engineer | AI/ML Developer | Backend-oriented builder**
 
+<p align="center">
+  <a href="https://github.com/DenverCoder1/readme-typing-svg">
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=18&amp;pause=1400&amp;color=2563EB&amp;center=true&amp;vCenter=true&amp;width=720&amp;height=38&amp;duration=3200&amp;lines=Applied+AI%2FML+%7C+Backend+Systems;Building+practical%2C+deployable+software" alt="Animated focus: applied AI/ML, backend systems, and practical software" width="720" />
+  </a>
+</p>
+
 I build practical software where backend systems, data, and user-facing workflows meet — from measurable ML experiments to deployable applications.
 
 Hyderabad, India · Computer Science Engineering (AI/ML) · Open to software engineering internships and entry-level roles
