@@ -1,22 +1,26 @@
 # Marupaka Karthikesh
 
-**Software Engineer | AI/ML Developer | Backend-oriented builder**
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero/hero-static.svg">
+  <img src="./assets/hero/hero-animated.svg" alt="Marupaka Karthikesh — software engineering, applied AI/ML, backend systems, and practical data products" width="100%">
+</picture>
 
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=18&amp;pause=1400&amp;color=2563EB&amp;center=true&amp;vCenter=true&amp;width=720&amp;height=38&amp;duration=3200&amp;lines=Applied+AI%2FML+%7C+Backend+Systems;Building+practical%2C+deployable+software" alt="Animated focus: applied AI/ML, backend systems, and practical software" width="720" />
-  </a>
-</p>
+**Computer Science Engineering student · Applied AI/ML · Backend systems**
 
-I build practical software where backend systems, data, and user-facing workflows meet — from measurable ML experiments to deployable applications.
+I build practical software where data, backend services, and user-facing workflows meet — from measurable ML experiments to deployable applications.
 
-Hyderabad, India · Computer Science Engineering (AI/ML) · Open to software engineering internships and entry-level roles
+Hyderabad, India · Open to software engineering internships and entry-level roles
 
 [Portfolio](https://karthikeshportfolio.netlify.app) · [LinkedIn](https://www.linkedin.com/in/m-karthikesh-111222abc/) · [Email](mailto:karthikesh04.m@gmail.com)
 
 ## About
 
-I’m a Computer Science Engineering student focused on applied AI/ML and backend development. I like turning a problem into a complete, inspectable system: define how success is measured, build the workflow around it, and make the result usable.
+I like turning a problem into a complete, inspectable system: define how success is measured, build the workflow around it, and make the result usable. My interests include reproducible ML evaluation, reliable backend workflows, and useful data products.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/terminal/terminal-static.svg">
+  <img src="./assets/terminal/terminal-animated.svg" alt="Terminal introduction: applied machine learning, backend workflows, reproducible evaluation, and practical deployment" width="100%">
+</picture>
 
 ## Selected work
 
@@ -35,6 +39,11 @@ A web workbench for exploring imbalanced classification datasets and comparing s
 - Upload a dataset, inspect class imbalance, configure experiments, and compare model evaluations.
 - [Open the project demo](https://imbalanced-data-handling.vercel.app)
 - **Technologies:** React, TypeScript, FastAPI, scikit-learn, imbalanced-learn, XGBoost
+
+<p align="center">
+  <img src="./assets/projects/imbalancelab-dashboard.png" alt="ImbalanceLab dashboard in local demo mode, showing experiment summaries and sample evaluation metrics" width="100%">
+</p>
+<p align="center"><sub>Real application screenshot using bundled demo fixtures; displayed figures are illustrative sample data, not production results.</sub></p>
 
 ### [Async Document Processing Workflow](https://github.com/Techtitan-techy/Async-Documents-Processing-System)
 
@@ -68,17 +77,25 @@ A business document app for creating quotes, proposals, invoices, and contracts 
 | Data and ML | scikit-learn, imbalanced-learn, XGBoost, TF-IDF |
 | Databases and messaging | PostgreSQL, Redis, Supabase |
 | Cloud and infrastructure | Docker, Kubernetes/GKE, Google Cloud Storage |
-| Tools | Git, GitHub, Linux |
+| Developer tools | Git, GitHub, Linux |
 
 ## Engineering activity
 
-My public work centers on reproducible model evaluation, observable backend workflows, and usable ML-backed applications. The linked repositories contain the implementation details, project history, and (where available) benchmark and test reports; I avoid third-party activity counters and unsupported adoption claims.
+This contribution visualization is generated from my public GitHub activity. For reduced-motion preferences, the same asset shows a static contribution graph.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/contribution-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/contributions/contribution-snake-light.svg">
+  <img src="./assets/contributions/contribution-snake-dark.svg" alt="Animated snake traversing my authentic GitHub contribution graph; a static graph is shown when reduced motion is preferred" width="100%">
+</picture>
+
+[View my GitHub activity](https://github.com/Techtitan-techy)
 
 ## Currently building
 
-**Current project:** [Add the project you are actively building and its next concrete milestone.]
+**Current project:** [Add the project you are actively building] — [add its next concrete milestone].
 
-**Exploring:** Applied ML evaluation, backend system design, and deployment workflows — themes reflected in the projects above.
+**Exploring:** applied ML evaluation, backend system design, and deployment workflows.
 
 ## Contact
 

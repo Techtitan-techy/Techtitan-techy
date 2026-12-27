@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title description">
+  <title id="title">Marupaka Karthikesh — software engineer</title>
+  <desc id="description">A dark terminal-inspired animated profile banner with an engineering focus line.</desc>
+  <defs>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <clipPath id="role-reveal">
+      <rect x="64" y="164" width="1070" height="34">
+        <animate attributeName="width" values="0;1070;1070;0;0" keyTimes="0;0.24;0.74;0.82;1" dur="8s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+  <rect x="1" y="1" width="1198" height="248" rx="22" fill="#0b1220" stroke="#26334a" stroke-width="2"/>
+  <path d="M64 218H1136" stroke="#24334a" stroke-width="1"/>
+  <path d="M64 218H330" stroke="url(#accent)" stroke-width="2" stroke-linecap="round" stroke-dasharray="110 270">
+    <animate attributeName="stroke-dashoffset" from="380" to="0" dur="7s" repeatCount="indefinite"/>
+  </path>
+  <text x="64" y="82" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="42" font-weight="700">Marupaka Karthikesh</text>
+  <text x="66" y="119" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" letter-spacing="2">SOFTWARE ENGINEERING · APPLIED AI/ML · BACKEND SYSTEMS</text>
+  <g clip-path="url(#role-reveal)" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="19">
+    <text x="64" y="190">Applied AI/ML · Backend systems · Practical data products</text>
+  </g>
+  <rect x="64" y="225" width="8" height="3" rx="1.5" fill="#38bdf8">
+    <animate attributeName="opacity" values="1;1;0.35;1" dur="1.2s" repeatCount="indefinite"/>
+  </rect>
+</svg>

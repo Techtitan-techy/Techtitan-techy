@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="350" viewBox="0 0 1100 350" role="img" aria-labelledby="title description">
+  <title id="title">Terminal introduction</title>
+  <desc id="description">A static terminal-style introduction showing identity, technical focus, and engineering approach.</desc>
+  <rect x="1" y="1" width="1098" height="348" rx="18" fill="#0b1220" stroke="#26334a" stroke-width="2"/>
+  <path d="M1 57H1099" stroke="#26334a" stroke-width="2"/>
+  <circle cx="29" cy="29" r="6" fill="#fb7185"/>
+  <circle cx="51" cy="29" r="6" fill="#fbbf24"/>
+  <circle cx="73" cy="29" r="6" fill="#34d399"/>
+  <text x="101" y="35" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14">karthikesh — profile</text>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="18">
+    <text x="42" y="105" fill="#38bdf8">$ whoami</text>
+    <text x="169" y="105" fill="#e2e8f0">Computer Science Engineering student · AI/ML</text>
+    <text x="42" y="158" fill="#38bdf8">$ focus</text>
+    <text x="169" y="158" fill="#e2e8f0">Applied machine learning · backend workflows · data products</text>
+    <text x="42" y="211" fill="#38bdf8">$ approach</text>
+    <text x="169" y="211" fill="#e2e8f0">Measure carefully → build the workflow → make it usable</text>
+    <text x="42" y="264" fill="#38bdf8">$ explore</text>
+    <text x="169" y="264" fill="#e2e8f0">Reproducible evaluation · reliable APIs · practical deployment</text>
+  </g>
+  <path d="M42 305H1058" stroke="#26334a" stroke-width="1"/>
+  <text x="42" y="330" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13">No inflated claims. Just projects, experiments, and the work behind them.</text>
+</svg>
