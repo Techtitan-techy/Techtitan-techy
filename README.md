@@ -11,7 +11,7 @@ I build practical software where data, backend services, and user-facing workflo
 
 Hyderabad, India · Open to software engineering internships and entry-level roles
 
-[Portfolio](https://karthikeshportfolio.netlify.app) · [LinkedIn](https://www.linkedin.com/in/m-karthikesh-111222abc/) · [Email](mailto:karthikesh04.m@gmail.com)
+[Portfolio](https://karthikeshportfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/m-karthikesh-111222abc/) · [Email](mailto:karthikesh04.m@gmail.com)
 
 ## About
 
